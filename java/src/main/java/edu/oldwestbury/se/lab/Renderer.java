@@ -3,14 +3,14 @@ package edu.oldwestbury.se.lab;
 import edu.oldwestbury.se.lab.shapes.*;
 
 public class Renderer {
-    public Rectangle rectangle;
+    private Shape shape;
     
-    Renderer(Rectangle rectangle) {
-        this.rectangle = rectangle;
+    Renderer(Shape shape) {
+        this.shape = shape;
     }
 
     void draw() {
-        double area = rectangle.getArea();
+        double area = shape.getArea();
 
         // assume implementation
 
